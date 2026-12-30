@@ -1,0 +1,504 @@
+{
+ "api_version": "v1",
+ "generated_at": "2026-12-25T03:00:00Z",
+ "timezone_of_timestamps": "UTC",
+ "files": [
+  {
+   "table": "fki_orders",
+   "path": "fki_orders/2025-11.ndjson.gz",
+   "row_count": 42059,
+   "sum_order_value": 80027273.87
+  },
+  {
+   "table": "oms_shipments",
+   "path": "oms_shipments/2025-11.ndjson.gz",
+   "row_count": 52930,
+   "sum_shipment_value": 79355027.24
+  },
+  {
+   "table": "shipments",
+   "path": "shipments/2025-11.ndjson.gz",
+   "row_count": 52000,
+   "sum_shipment_value": 77882049.81
+  },
+  {
+   "table": "shipment_tokens",
+   "path": "shipment_tokens/2025-11.ndjson.gz",
+   "row_count": 52000
+  },
+  {
+   "table": "shipment_events",
+   "path": "shipment_events/2025-11.ndjson.gz",
+   "row_count": 161697
+  },
+  {
+   "table": "sl_records",
+   "path": "sl_records/2025-11.ndjson.gz",
+   "row_count": 49719,
+   "sum_sl_value": 74478561.93
+  },
+  {
+   "table": "fki_orders",
+   "path": "fki_orders/2025-12.ndjson.gz",
+   "row_count": 45321,
+   "sum_order_value": 86878758.0
+  },
+  {
+   "table": "oms_shipments",
+   "path": "oms_shipments/2025-12.ndjson.gz",
+   "row_count": 58005,
+   "sum_shipment_value": 87181200.8
+  },
+  {
+   "table": "shipments",
+   "path": "shipments/2025-12.ndjson.gz",
+   "row_count": 57000,
+   "sum_shipment_value": 85678506.17
+  },
+  {
+   "table": "shipment_tokens",
+   "path": "shipment_tokens/2025-12.ndjson.gz",
+   "row_count": 57000
+  },
+  {
+   "table": "shipment_events",
+   "path": "shipment_events/2025-12.ndjson.gz",
+   "row_count": 181946
+  },
+  {
+   "table": "sl_records",
+   "path": "sl_records/2025-12.ndjson.gz",
+   "row_count": 54991,
+   "sum_sl_value": 82630423.01
+  },
+  {
+   "table": "fki_orders",
+   "path": "fki_orders/2026-01.ndjson.gz",
+   "row_count": 39682,
+   "sum_order_value": 76190476.38
+  },
+  {
+   "table": "oms_shipments",
+   "path": "oms_shipments/2026-01.ndjson.gz",
+   "row_count": 50900,
+   "sum_shipment_value": 76685106.22
+  },
+  {
+   "table": "shipments",
+   "path": "shipments/2026-01.ndjson.gz",
+   "row_count": 50000,
+   "sum_shipment_value": 75339903.27
+  },
+  {
+   "table": "shipment_tokens",
+   "path": "shipment_tokens/2026-01.ndjson.gz",
+   "row_count": 50000
+  },
+  {
+   "table": "shipment_events",
+   "path": "shipment_events/2026-01.ndjson.gz",
+   "row_count": 160574
+  },
+  {
+   "table": "sl_records",
+   "path": "sl_records/2026-01.ndjson.gz",
+   "row_count": 49203,
+   "sum_sl_value": 74009973.1
+  },
+  {
+   "table": "fki_orders",
+   "path": "fki_orders/2026-02.ndjson.gz",
+   "row_count": 38398,
+   "sum_order_value": 73589287.32
+  },
+  {
+   "table": "oms_shipments",
+   "path": "oms_shipments/2026-02.ndjson.gz",
+   "row_count": 48870,
+   "sum_shipment_value": 73348904.23
+  },
+  {
+   "table": "shipments",
+   "path": "shipments/2026-02.ndjson.gz",
+   "row_count": 48000,
+   "sum_shipment_value": 72008182.42
+  },
+  {
+   "table": "shipment_tokens",
+   "path": "shipment_tokens/2026-02.ndjson.gz",
+   "row_count": 48000
+  },
+  {
+   "table": "shipment_events",
+   "path": "shipment_events/2026-02.ndjson.gz",
+   "row_count": 153463
+  },
+  {
+   "table": "sl_records",
+   "path": "sl_records/2026-02.ndjson.gz",
+   "row_count": 47008,
+   "sum_sl_value": 70536100.43
+  },
+  {
+   "table": "fki_orders",
+   "path": "fki_orders/2026-03.ndjson.gz",
+   "row_count": 42244,
+   "sum_order_value": 80218499.7
+  },
+  {
+   "table": "oms_shipments",
+   "path": "oms_shipments/2026-03.ndjson.gz",
+   "row_count": 52930,
+   "sum_shipment_value": 79159610.32
+  },
+  {
+   "table": "shipments",
+   "path": "shipments/2026-03.ndjson.gz",
+   "row_count": 52000,
+   "sum_shipment_value": 77743496.39
+  },
+  {
+   "table": "shipment_tokens",
+   "path": "shipment_tokens/2026-03.ndjson.gz",
+   "row_count": 52000
+  },
+  {
+   "table": "shipment_events",
+   "path": "shipment_events/2026-03.ndjson.gz",
+   "row_count": 166826
+  },
+  {
+   "table": "sl_records",
+   "path": "sl_records/2026-03.ndjson.gz",
+   "row_count": 51024,
+   "sum_sl_value": 76311126.4
+  },
+  {
+   "table": "fki_orders",
+   "path": "fki_orders/2026-04.ndjson.gz",
+   "row_count": 40901,
+   "sum_order_value": 77893038.58
+  },
+  {
+   "table": "oms_shipments",
+   "path": "oms_shipments/2026-04.ndjson.gz",
+   "row_count": 51915,
+   "sum_shipment_value": 77759394.48
+  },
+  {
+   "table": "shipments",
+   "path": "shipments/2026-04.ndjson.gz",
+   "row_count": 51000,
+   "sum_shipment_value": 76391733.7
+  },
+  {
+   "table": "shipment_tokens",
+   "path": "shipment_tokens/2026-04.ndjson.gz",
+   "row_count": 51000
+  },
+  {
+   "table": "shipment_events",
+   "path": "shipment_events/2026-04.ndjson.gz",
+   "row_count": 162980
+  },
+  {
+   "table": "sl_records",
+   "path": "sl_records/2026-04.ndjson.gz",
+   "row_count": 49914,
+   "sum_sl_value": 74793857.99
+  },
+  {
+   "table": "fki_orders",
+   "path": "fki_orders/2026-05.ndjson.gz",
+   "row_count": 42576,
+   "sum_order_value": 81328613.07
+  },
+  {
+   "table": "oms_shipments",
+   "path": "oms_shipments/2026-05.ndjson.gz",
+   "row_count": 53945,
+   "sum_shipment_value": 81166009.29
+  },
+  {
+   "table": "shipments",
+   "path": "shipments/2026-05.ndjson.gz",
+   "row_count": 53000,
+   "sum_shipment_value": 79699292.83
+  },
+  {
+   "table": "shipment_tokens",
+   "path": "shipment_tokens/2026-05.ndjson.gz",
+   "row_count": 53000
+  },
+  {
+   "table": "shipment_events",
+   "path": "shipment_events/2026-05.ndjson.gz",
+   "row_count": 170093
+  },
+  {
+   "table": "sl_records",
+   "path": "sl_records/2026-05.ndjson.gz",
+   "row_count": 52464,
+   "sum_sl_value": 78767977.36
+  },
+  {
+   "table": "fki_orders",
+   "path": "fki_orders/2026-06.ndjson.gz",
+   "row_count": 41591,
+   "sum_order_value": 79973198.72
+  },
+  {
+   "table": "oms_shipments",
+   "path": "oms_shipments/2026-06.ndjson.gz",
+   "row_count": 52930,
+   "sum_shipment_value": 79713531.21
+  },
+  {
+   "table": "shipments",
+   "path": "shipments/2026-06.ndjson.gz",
+   "row_count": 52000,
+   "sum_shipment_value": 78341855.28
+  },
+  {
+   "table": "shipment_tokens",
+   "path": "shipment_tokens/2026-06.ndjson.gz",
+   "row_count": 52000
+  },
+  {
+   "table": "shipment_events",
+   "path": "shipment_events/2026-06.ndjson.gz",
+   "row_count": 166063
+  },
+  {
+   "table": "sl_records",
+   "path": "sl_records/2026-06.ndjson.gz",
+   "row_count": 50395,
+   "sum_sl_value": 75931490.97
+  },
+  {
+   "table": "fki_orders",
+   "path": "fki_orders/2026-07.ndjson.gz",
+   "row_count": 43113,
+   "sum_order_value": 83215053.76
+  },
+  {
+   "table": "oms_shipments",
+   "path": "oms_shipments/2026-07.ndjson.gz",
+   "row_count": 54960,
+   "sum_shipment_value": 83506348.56
+  },
+  {
+   "table": "shipments",
+   "path": "shipments/2026-07.ndjson.gz",
+   "row_count": 54000,
+   "sum_shipment_value": 82058414.67
+  },
+  {
+   "table": "shipment_tokens",
+   "path": "shipment_tokens/2026-07.ndjson.gz",
+   "row_count": 54000
+  },
+  {
+   "table": "shipment_events",
+   "path": "shipment_events/2026-07.ndjson.gz",
+   "row_count": 172777
+  },
+  {
+   "table": "sl_records",
+   "path": "sl_records/2026-07.ndjson.gz",
+   "row_count": 53040,
+   "sum_sl_value": 80430259.51
+  },
+  {
+   "table": "fki_orders",
+   "path": "fki_orders/2026-08.ndjson.gz",
+   "row_count": 44533,
+   "sum_order_value": 85048271.81
+  },
+  {
+   "table": "oms_shipments",
+   "path": "oms_shipments/2026-08.ndjson.gz",
+   "row_count": 55975,
+   "sum_shipment_value": 83980170.91
+  },
+  {
+   "table": "shipments",
+   "path": "shipments/2026-08.ndjson.gz",
+   "row_count": 55000,
+   "sum_shipment_value": 82460975.2
+  },
+  {
+   "table": "shipment_tokens",
+   "path": "shipment_tokens/2026-08.ndjson.gz",
+   "row_count": 55000
+  },
+  {
+   "table": "shipment_events",
+   "path": "shipment_events/2026-08.ndjson.gz",
+   "row_count": 176405
+  },
+  {
+   "table": "sl_records",
+   "path": "sl_records/2026-08.ndjson.gz",
+   "row_count": 53806,
+   "sum_sl_value": 80730021.09
+  },
+  {
+   "table": "fki_orders",
+   "path": "fki_orders/2026-09.ndjson.gz",
+   "row_count": 44943,
+   "sum_order_value": 85478254.66
+  },
+  {
+   "table": "oms_shipments",
+   "path": "oms_shipments/2026-09.ndjson.gz",
+   "row_count": 56990,
+   "sum_shipment_value": 85273440.71
+  },
+  {
+   "table": "shipments",
+   "path": "shipments/2026-09.ndjson.gz",
+   "row_count": 56000,
+   "sum_shipment_value": 83698076.2
+  },
+  {
+   "table": "shipment_tokens",
+   "path": "shipment_tokens/2026-09.ndjson.gz",
+   "row_count": 56000
+  },
+  {
+   "table": "shipment_events",
+   "path": "shipment_events/2026-09.ndjson.gz",
+   "row_count": 178687
+  },
+  {
+   "table": "sl_records",
+   "path": "sl_records/2026-09.ndjson.gz",
+   "row_count": 54776,
+   "sum_sl_value": 81863416.0
+  },
+  {
+   "table": "fki_orders",
+   "path": "fki_orders/2026-10.ndjson.gz",
+   "row_count": 46864,
+   "sum_order_value": 89106968.41
+  },
+  {
+   "table": "oms_shipments",
+   "path": "oms_shipments/2026-10.ndjson.gz",
+   "row_count": 60035,
+   "sum_shipment_value": 89677241.43
+  },
+  {
+   "table": "shipments",
+   "path": "shipments/2026-10.ndjson.gz",
+   "row_count": 59000,
+   "sum_shipment_value": 88141949.5
+  },
+  {
+   "table": "shipment_tokens",
+   "path": "shipment_tokens/2026-10.ndjson.gz",
+   "row_count": 59000
+  },
+  {
+   "table": "shipment_events",
+   "path": "shipment_events/2026-10.ndjson.gz",
+   "row_count": 188722
+  },
+  {
+   "table": "sl_records",
+   "path": "sl_records/2026-10.ndjson.gz",
+   "row_count": 57693,
+   "sum_sl_value": 86178751.25
+  },
+  {
+   "table": "fki_orders",
+   "path": "fki_orders/2026-11.ndjson.gz",
+   "row_count": 47720,
+   "sum_order_value": 91044679.43
+  },
+  {
+   "table": "oms_shipments",
+   "path": "oms_shipments/2026-11.ndjson.gz",
+   "row_count": 59020,
+   "sum_shipment_value": 88310172.58
+  },
+  {
+   "table": "shipments",
+   "path": "shipments/2026-11.ndjson.gz",
+   "row_count": 58000,
+   "sum_shipment_value": 86807957.1
+  },
+  {
+   "table": "shipment_tokens",
+   "path": "shipment_tokens/2026-11.ndjson.gz",
+   "row_count": 58000
+  },
+  {
+   "table": "shipment_events",
+   "path": "shipment_events/2026-11.ndjson.gz",
+   "row_count": 186060
+  },
+  {
+   "table": "sl_records",
+   "path": "sl_records/2026-11.ndjson.gz",
+   "row_count": 56665,
+   "sum_sl_value": 84669016.43
+  },
+  {
+   "table": "fki_orders",
+   "path": "fki_orders/2026-12.ndjson.gz",
+   "row_count": 44464,
+   "sum_order_value": 85198479.81
+  },
+  {
+   "table": "oms_shipments",
+   "path": "oms_shipments/2026-12.ndjson.gz",
+   "row_count": 61040,
+   "sum_shipment_value": 91950421.38
+  },
+  {
+   "table": "shipments",
+   "path": "shipments/2026-12.ndjson.gz",
+   "row_count": 60000,
+   "sum_shipment_value": 90401336.58
+  },
+  {
+   "table": "shipment_tokens",
+   "path": "shipment_tokens/2026-12.ndjson.gz",
+   "row_count": 60000
+  },
+  {
+   "table": "shipment_events",
+   "path": "shipment_events/2026-12.ndjson.gz",
+   "row_count": 199307
+  },
+  {
+   "table": "sl_records",
+   "path": "sl_records/2026-12.ndjson.gz",
+   "row_count": 59173,
+   "sum_sl_value": 89208343.88
+  },
+  {
+   "table": "sideline_queue",
+   "path": "sideline_queue/all.ndjson.gz",
+   "row_count": 4395
+  },
+  {
+   "table": "job_runs",
+   "path": "job_runs/all.ndjson.gz",
+   "row_count": 2949
+  },
+  {
+   "table": "job_dependencies",
+   "path": "job_dependencies/all.ndjson.gz",
+   "row_count": 7
+  },
+  {
+   "table": "recon_snapshots",
+   "path": "recon_snapshots/all.ndjson.gz",
+   "row_count": 419,
+   "sum_missing_value_mtd": 398993978.15
+  }
+ ]
+}
